@@ -56,6 +56,10 @@
 @media(max-width:550px){.location-group{padding:18px 15px}.location-cards{gap:9px}.location-card{padding:12px}.location-card h3{font-size:.94rem}}
 @media(max-width:420px){.location-cards{grid-template-columns:1fr}}
 
+/* Location detail: only named facilities with a detail page use links. */
+.location-facility-link { color:var(--ink); text-decoration:none; }
+.location-facility-link:hover { color:var(--accent); }
+
 /* English section names with quiet Japanese annotations */
 .article-section h2 .section-heading-ja{font:400 .72rem/1.5 var(--font-body);letter-spacing:normal;color:var(--quiet);white-space:normal;}
 .article-toc .toc-label-ja{font:400 .72rem/1.4 var(--font-body);color:var(--quiet);margin-left:8px;}

@@ -374,6 +374,20 @@
       "page": "logan.html"
     },
     {
+      "id": "63",
+      "region": null,
+      "character": "IRIS",
+      "page": "iris.html",
+      "name_ja": "アイリス"
+    },
+    {
+      "id": "64",
+      "region": null,
+      "character": "AOIFE",
+      "page": "aoife.html",
+      "name_ja": "イーファ"
+    },
+    {
       "id": "1000",
       "region": null,
       "character": "KAMUI",
@@ -385,13 +399,6 @@
       "region": null,
       "character": "XIAOBAI",
       "page": "xiaobai.html"
-    },
-    {
-      "id": "1002",
-      "region": null,
-      "character": "IRIS",
-      "page": "iris.html",
-      "name_ja": "アイリス"
     }
   ]
 }

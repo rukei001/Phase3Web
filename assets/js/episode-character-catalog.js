@@ -40,6 +40,15 @@ window.PHASE3_EPISODE_CATALOG = {
       ]
     },
     {
+      "id": "aoife",
+      "name": "AOIFE",
+      "search": "イーファ Aoife Wallace Scotland Edinburgh Irish Pub Basilisk",
+      "href": "../characters/aoife.html",
+      "factions": [
+        "un"
+      ]
+    },
+    {
       "id": "gray",
       "name": "GRAY",
       "search": "グレイ Gray Alexander",

@@ -172,3 +172,8 @@ a.department-person-identity:hover .department-person-name {color:var(--accent);
 .smoker-index-section .smoker-index-grid {margin:0;}
 .smoker-index-section .smoker-index-grid + h3 {margin-top:30px;}
 .smoker-details-section .department-person-card[id] {scroll-margin-top:110px;}
+
+/* Establishment sections: match the spacing of other standalone article sections. */
+.basilisk-trivia { margin-top:52px; }
+/* Compact empty gallery slots until the establishment has artwork. */
+.basilisk-gallery .gallery-placeholder { min-height:96px; }

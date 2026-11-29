@@ -8,6 +8,9 @@
 */
 window.PHASE3_REGION_THUMBNAILS = {
   "limina-city": "", // Limina City
+  "limina-city-hall": "", // Limina City Hall
+  "un-office": "", // UN Office
+  "irish-pub-basilisk": "", // Irish Pub Basilisk
   "area-01": "", // Area 01
   "zone100": "", // Zone100
   "prohibited-area": "", // Prohibited Area
