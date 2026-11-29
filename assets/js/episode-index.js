@@ -17,6 +17,7 @@
       !clearButton || !count || !empty || !mainOptions || !castOptions || !catalog) return;
 
   const entries = [...list.querySelectorAll('.episode-entry')];
+  const categories = [...list.querySelectorAll('.episode-category')];
   const byId = new Map(catalog.characters.map(character => [character.id, character]));
   const splitValues = value => (value || '').split('|').map(item => item.trim()).filter(Boolean);
   const normalize = value => (value || '').normalize('NFKC').toLocaleLowerCase('ja').trim();
@@ -58,6 +59,15 @@
         (!arc || entry.dataset.episodeArc === arc);
       entry.hidden = !visible;
       if (visible) shown++;
+    }
+
+    // フィルター中は該当作品のないカテゴリーを隠す。
+    // 通常時は、まだ作品のないカテゴリーも見出しだけ表示しておく。
+    const filtered = Boolean(main || cast || faction || arc);
+    for (const category of categories) {
+      const hasMatch = [...category.querySelectorAll('.episode-entry')]
+        .some(entry => !entry.hidden);
+      category.hidden = shown === 0 || (filtered && !hasMatch);
     }
 
     count.textContent = `${shown} / ${entries.length} EPISODES`;

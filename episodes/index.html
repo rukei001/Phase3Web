@@ -40,15 +40,15 @@
       <div class="episode-controls">
         <div class="episode-filter-field">
           <label for="episode-main-filter">MAIN CHARACTER</label>
-          <input id="episode-main-filter" type="search" list="episode-main-options"
-                 placeholder="Search by name" autocomplete="off" aria-controls="episode-list" />
+          <input id="episode-main-filter" type="search" list="episode-main-options" placeholder="Search by name"
+            autocomplete="off" aria-controls="episode-list" />
           <datalist id="episode-main-options"></datalist>
         </div>
 
         <div class="episode-filter-field">
           <label for="episode-character-filter">CAST</label>
           <input id="episode-character-filter" type="search" list="episode-character-options"
-                 placeholder="Search by name" autocomplete="off" aria-controls="episode-list" />
+            placeholder="Search by name" autocomplete="off" aria-controls="episode-list" />
           <datalist id="episode-character-options"></datalist>
         </div>
 
@@ -83,76 +83,123 @@
       </div>
 
       <div class="episode-list" id="episode-list">
+        <section class="episode-category" data-episode-category="past" aria-labelledby="episode-category-past">
+          <h3 class="episode-category-heading" id="episode-category-past">PAST ARC</h3>
+          <div class="episode-category-list">
+            <details class="episode-entry" data-episode-main="livi|valter"
+              data-episode-characters="livi|valter|azreto" data-episode-factions="un"
+              data-episode-arc="past">
+              <summary class="episode-entry-summary">
+                <span class="episode-entry-heading">
+                  <h4><a href="Livi1952.html">LIVI & VALTER 1952-1956</a></h4>
+                  <span class="episode-entry-main" aria-label="Main characters">
+                  <span class="episode-person"><a href="../characters/livi.html">LIVI</a>,</span>
+                  <span class="episode-person"><a href="../characters/valter.html">VALTER</a></span>
+                  </span>
+                </span>
+                <span class="episode-entry-toggle section-collapse-icon" aria-hidden="true">▸</span>
+              </summary>
+              <div class="episode-entry-content">
+                <p class="episode-entry-description">1952年から1956年まで、ヴァルテルの希望から絶望まで</p>
+                <div class="episode-entry-people" aria-label="Characters">
+                  <span class="episode-person"><a href="../characters/livi.html">LIVI</a>,</span>
+                  <span class="episode-person"><a href="../characters/valter.html">VALTER</a>,</span>
+                  <span class="episode-person"><a href="../characters/azreto.html">AZRETO</a></span>
+                </div>
+                <p class="episode-entry-type"><span>PAST ARC / 過去編</span><span class="episode-entry-factions"><a
+                      href="../world/UN.html">UN</a></span></p>
+              </div>
+            </details>
 
-        <details class="episode-entry"
-                 data-episode-main="noah|raine|leon"
-                 data-episode-characters="noah|raine|leon|vittoria|leonor|jack|valter|livi|azreto"
-                 data-episode-factions="un" data-episode-arc="present">
-          <summary class="episode-entry-summary">
-            <span class="episode-entry-heading">
-              <h3><a href="otearai.html">お手洗い</a></h3>
-              <span class="episode-entry-main" aria-label="Main characters">
-                <span class="episode-person"><a href="../characters/noah.html">NOAH</a>,</span>
-                <span class="episode-person"><a href="../characters/raine.html">RAINE</a>,</span>
-                <span class="episode-person"><a href="../characters/leon.html">LEON</a></span>
-              </span>
-            </span>
-            <span class="episode-entry-toggle section-collapse-icon" aria-hidden="true">▸</span>
-          </summary>
-          <div class="episode-entry-content">
-            <p class="episode-entry-description">異形討伐機構職員の手洗い事情を監視するノアたちの一幕。全く汚ねえ野郎どもばかりだ！</p>
-            <div class="episode-entry-people" aria-label="Characters">
-              <span class="episode-person"><a href="../characters/noah.html">NOAH</a>,</span>
-                <span class="episode-person"><a href="../characters/raine.html">RAINE</a>,</span>
-                <span class="episode-person"><a href="../characters/leon.html">LEON</a>,</span>
-              <span class="episode-person"><a href="../characters/vittoria.html">VITTORIA</a>,</span>
-                <span class="episode-person"><a href="../characters/leonor.html">LEONOR</a>,</span>
-                <span class="episode-person"><a href="../characters/jack.html">JACK</a>,</span>
-                <span class="episode-person"><a href="../characters/valter.html">VALTER</a>,</span>
-                <span class="episode-person"><a href="../characters/livi.html">LIVI</a>,</span>
-                <span class="episode-person"><a href="../characters/azreto.html">AZRETO</a></span>
-            </div>
-            <p class="episode-entry-type"><span>PRESENT ARC / 現在編</span><span class="episode-entry-factions"><a href="../world/UN.html">UN</a></span></p>
           </div>
-        </details>
+        </section>
 
-        
-        <details class="episode-entry"
-                 data-episode-main="noah|raine|leon"
-                 data-episode-characters="noah|raine|leon|vittoria|leonor|jack|valter|livi|azreto"
-                 data-episode-factions="un" data-episode-arc="present">
-          <summary class="episode-entry-summary">
-            <span class="episode-entry-heading">
-              <h3><a href="otearai2.html">お手洗い(検閲版)</a></h3>
-              <span class="episode-entry-main" aria-label="Main characters">
-                <span class="episode-person"><a href="../characters/noah.html">NOAH</a>,</span>
-                <span class="episode-person"><a href="../characters/raine.html">RAINE</a>,</span>
-                <span class="episode-person"><a href="../characters/leon.html">LEON</a></span>
+        <section class="episode-category" data-episode-category="daily" aria-labelledby="episode-category-daily">
+          <h3 class="episode-category-heading" id="episode-category-daily">DAILY LIFE</h3>
+          <div class="episode-category-list">
+            <details class="episode-entry" data-episode-main="noah|raine|leon"
+              data-episode-characters="noah|raine|leon|vittoria|leonor|jack|valter|livi|azreto" data-episode-factions="un"
+              data-episode-arc="present">
+              <summary class="episode-entry-summary">
+                <span class="episode-entry-heading">
+                  <h4><a href="otearai.html">お手洗い</a></h4>
+                  <span class="episode-entry-main" aria-label="Main characters">
+                    <span class="episode-person"><a href="../characters/noah.html">NOAH</a>,</span>
+                    <span class="episode-person"><a href="../characters/raine.html">RAINE</a>,</span>
+                    <span class="episode-person"><a href="../characters/leon.html">LEON</a></span>
+                  </span>
+                </span>
+                <span class="episode-entry-toggle section-collapse-icon" aria-hidden="true">▸</span>
+              </summary>
+              <div class="episode-entry-content">
+                <p class="episode-entry-description">異形討伐機構職員の手洗い事情を監視するノアたちの一幕。全く汚ねえ野郎どもばかりだ！</p>
+                <div class="episode-entry-people" aria-label="Characters">
+                  <span class="episode-person"><a href="../characters/noah.html">NOAH</a>,</span>
+                  <span class="episode-person"><a href="../characters/raine.html">RAINE</a>,</span>
+                  <span class="episode-person"><a href="../characters/leon.html">LEON</a>,</span>
+                  <span class="episode-person"><a href="../characters/vittoria.html">VITTORIA</a>,</span>
+                  <span class="episode-person"><a href="../characters/leonor.html">LEONOR</a>,</span>
+                  <span class="episode-person"><a href="../characters/jack.html">JACK</a>,</span>
+                  <span class="episode-person"><a href="../characters/valter.html">VALTER</a>,</span>
+                  <span class="episode-person"><a href="../characters/livi.html">LIVI</a>,</span>
+                  <span class="episode-person"><a href="../characters/azreto.html">AZRETO</a></span>
+                </div>
+                <p class="episode-entry-type"><span>PRESENT ARC / 現在編</span><span class="episode-entry-factions"><a
+                      href="../world/UN.html">UN</a></span></p>
+              </div>
+            </details>
 
-              </span>
-            </span>
-            <span class="episode-entry-toggle section-collapse-icon" aria-hidden="true">▸</span>
-          </summary>
-          <div class="episode-entry-content">
+            <details class="episode-entry" data-episode-main="noah|raine|leon"
+              data-episode-characters="noah|raine|leon|vittoria|leonor|jack|valter|livi|azreto" data-episode-factions="un"
+              data-episode-arc="present">
+              <summary class="episode-entry-summary">
+                <span class="episode-entry-heading">
+                  <h4><a href="otearai2.html">お手洗い(検閲版)</a></h4>
+                  <span class="episode-entry-main" aria-label="Main characters">
+                    <span class="episode-person"><a href="../characters/noah.html">NOAH</a>,</span>
+                    <span class="episode-person"><a href="../characters/raine.html">RAINE</a>,</span>
+                    <span class="episode-person"><a href="../characters/leon.html">LEON</a></span>
 
-            <p class="episode-entry-description">検閲版です。</p>
-            <div class="episode-entry-people" aria-label="Characters">
-              <span class="episode-person"><a href="../characters/noah.html">NOAH</a>,</span>
-                <span class="episode-person"><a href="../characters/raine.html">RAINE</a>,</span>
-                <span class="episode-person"><a href="../characters/leon.html">LEON</a>,</span>
-              <span class="episode-person"><a href="../characters/vittoria.html">VITTORIA</a>,</span>
-                <span class="episode-person"><a href="../characters/leonor.html">LEONOR</a>,</span>
-                <span class="episode-person"><a href="../characters/jack.html">JACK</a>,</span>
-                <span class="episode-person"><a href="../characters/valter.html">VALTER</a>,</span>
-                <span class="episode-person"><a href="../characters/livi.html">LIVI</a>,</span>
-                <span class="episode-person"><a href="../characters/azreto.html">AZRETO</a></span>
-            </div>
-            <p class="episode-entry-type"><span>PRESENT ARC / 現在編</span><span class="episode-entry-factions"><a href="../world/UN.html">UN</a></span></p>
+                  </span>
+                </span>
+                <span class="episode-entry-toggle section-collapse-icon" aria-hidden="true">▸</span>
+              </summary>
+              <div class="episode-entry-content">
+
+                <p class="episode-entry-description">検閲版です。</p>
+                <div class="episode-entry-people" aria-label="Characters">
+                  <span class="episode-person"><a href="../characters/noah.html">NOAH</a>,</span>
+                  <span class="episode-person"><a href="../characters/raine.html">RAINE</a>,</span>
+                  <span class="episode-person"><a href="../characters/leon.html">LEON</a>,</span>
+                  <span class="episode-person"><a href="../characters/vittoria.html">VITTORIA</a>,</span>
+                  <span class="episode-person"><a href="../characters/leonor.html">LEONOR</a>,</span>
+                  <span class="episode-person"><a href="../characters/jack.html">JACK</a>,</span>
+                  <span class="episode-person"><a href="../characters/valter.html">VALTER</a>,</span>
+                  <span class="episode-person"><a href="../characters/livi.html">LIVI</a>,</span>
+                  <span class="episode-person"><a href="../characters/azreto.html">AZRETO</a></span>
+                </div>
+                <p class="episode-entry-type"><span>PRESENT ARC / 現在編</span><span class="episode-entry-factions"><a
+                      href="../world/UN.html">UN</a></span></p>
+              </div>
+            </details>
+
           </div>
-        </details>
+        </section>
 
+        <section class="episode-category" data-episode-category="main" aria-labelledby="episode-category-main">
+          <h3 class="episode-category-heading" id="episode-category-main">MAIN STORY</h3>
+          <div class="episode-category-list">
+          </div>
+        </section>
+
+        <section class="episode-category" data-episode-category="other" aria-labelledby="episode-category-other">
+          <h3 class="episode-category-heading" id="episode-category-other">OTHERS</h3>
+          <div class="episode-category-list">
+          </div>
+        </section>
 
       </div>
+
 
       <p class="episode-empty" id="episode-empty" hidden>NO EPISODES FOUND</p>
     </section>
@@ -160,4 +207,5 @@
 
   <footer class="site-footer"><b>PHASE3</b> // CHARACTER &amp; WORLD ARCHIVE</footer>
 </body>
+
 </html>

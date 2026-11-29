@@ -55,7 +55,19 @@
 }
 .episode-filter-clear:hover { color: var(--accent); border-color: var(--accent); }
 .episode-result-count { margin: 0; color: var(--quiet); font: 12px/1.7 var(--font-ui); }
-.episode-list { display: grid; gap: 16px; }
+/* INDEX / EPISODE LIST 内のジャンル別小見出し */
+.episode-list { display: grid; gap: 32px; }
+.episode-category[hidden] { display: none; }
+.episode-category-heading {
+  margin: 0 0 13px;
+  color: var(--accent);
+  font-family: var(--font-ui);
+  font-size: .87rem;
+  font-weight: 700;
+  letter-spacing: .13em;
+  line-height: 1.6;
+}
+.episode-category-list { display: grid; gap: 16px; }
 .episode-entry { border: 1px solid var(--line); background: var(--surface); }
 .episode-entry[hidden], .episode-empty[hidden] { display: none; }
 /* INDEX: キャラ個別ページの開閉矢印に合わせた ▸ を使用。 */
@@ -73,10 +85,10 @@
 .episode-entry-summary::marker { content: ''; }
 .episode-entry-summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 .episode-entry-heading { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 22px; min-width: 0; }
-.episode-entry-summary h3 { display: flex; align-items: center; gap: 12px; margin: 0; font-size: 1.02rem; line-height: 1.6; }
-.episode-entry-summary h3::before { content: ''; background: var(--accent); width: 3px; height: 22px; flex: 0 0 3px; }
-.episode-entry-summary h3 a { text-decoration: none; }
-.episode-entry-summary h3 a:hover { color: var(--accent); }
+.episode-entry-summary h4 { display: flex; align-items: center; gap: 12px; margin: 0; font-size: 1.02rem; line-height: 1.6; }
+.episode-entry-summary h4::before { content: ''; background: var(--accent); width: 3px; height: 22px; flex: 0 0 3px; }
+.episode-entry-summary h4 a { text-decoration: none; }
+.episode-entry-summary h4 a:hover { color: var(--accent); }
 .episode-entry-main { display: inline-flex; align-items: baseline; flex-wrap: wrap; gap: 0 0.34em; color: var(--muted); font-size: .82rem; line-height: 1.6; }
 .episode-entry-main a { color: var(--ink); font-weight: 700; text-decoration: none; }
 .episode-entry-main a:hover { color: var(--accent); }
