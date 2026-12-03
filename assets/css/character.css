@@ -253,3 +253,46 @@ dialog.gallery-lightbox::backdrop {background:rgba(2,4,8,.89);backdrop-filter:bl
 .character-related-pages {margin-top:22px;scroll-margin-top:105px;}
 .character-related-pages > h2 {display:flex;align-items:center;gap:12px;margin:0;font-size:1.28rem;}
 .character-related-pages > h2::before {content:'';width:4px;height:23px;flex:0 0 4px;background:var(--accent);}
+
+/* v22 / Optional character interview (Q&A).
+   Add one .qa-item per question; Q numbers are generated automatically.
+   Add hidden to the outer #qa details to hide the section and its TOC link. */
+#qa[hidden],
+main:not(:has(#qa:not([hidden]))) .character-toc a[href="#qa"] {display:none!important;}
+.qa-list {display:grid;gap:10px;counter-reset:qa-question;}
+.qa-item {min-width:0;background:var(--bg-deep);border:1px solid var(--line-soft);counter-increment:qa-question;}
+.qa-item[open] {border-color:var(--line);}
+.qa-question {
+  display:grid;grid-template-columns:3.5rem minmax(0,1fr) 1.15rem;
+  align-items:start;gap:12px;padding:15px 18px;list-style:none;cursor:pointer;
+}
+.qa-question::-webkit-details-marker {display:none;}
+.qa-question::marker {content:'';}
+.qa-question:hover {background:var(--surface-alt);}
+.qa-question:focus-visible {outline:2px solid var(--accent);outline-offset:-2px;}
+.qa-question-number,.qa-answer-label {
+  font:700 .91rem/1.9 var(--font-ui);letter-spacing:.055em;color:var(--accent);
+  font-variant-numeric:tabular-nums;
+}
+.qa-question-number::before {content:'Q.' counter(qa-question, decimal-leading-zero);}
+.qa-question-text {font-weight:650;min-width:0;overflow-wrap:anywhere;}
+.qa-toggle {
+  color:var(--muted);font:700 1.25rem/1 var(--font-ui);justify-self:end;
+  align-self:center;transition:transform .2s ease,color .2s ease;
+}
+.qa-item[open] > .qa-question .qa-toggle {transform:rotate(90deg);color:var(--accent);}
+.qa-answer {
+  display:grid;grid-template-columns:3.5rem minmax(0,1fr);gap:12px;
+  margin:0 18px;padding:16px 0 18px;border-top:1px solid var(--line-soft);
+}
+.qa-item:not([open]) > .qa-answer {display:none;}
+.qa-answer-label {color:var(--muted);}
+.qa-answer-text {min-width:0;overflow-wrap:anywhere;line-height:1.9;}
+.qa-answer-text p {max-width:none;margin:0 0 1em;}
+.qa-answer-text > :first-child {margin-top:0;}
+.qa-answer-text > :last-child {margin-bottom:0;}
+@media(max-width:460px) {
+  .qa-question {grid-template-columns:2.9rem minmax(0,1fr) 1rem;gap:8px;padding:12px;}
+  .qa-answer {grid-template-columns:2.9rem minmax(0,1fr);gap:8px;margin:0 12px;padding:12px 0 15px;}
+  .qa-question-number,.qa-answer-label {font-size:.84rem;}
+}
