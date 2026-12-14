@@ -33,7 +33,7 @@ window.PHASE3_CHARACTER_ICONS = {
   "ミシェル": "",
   "Mohamed": "",
   "ユルギス": "",
-  "ユーリ": "",
+  "ユーリ": "assets/images/icons/IconYuriy.webp",
   "ライネ": "assets/images/icons/IconRaine.webp",
   "リアム": "assets/images/icons/IconLiam.webp",
   "リタ": "",
@@ -61,7 +61,6 @@ window.PHASE3_CHARACTER_ICONS = {
   "ルートヴィヒ": "",
   "ルイス": "",
   "ヴィヴィアン": "",
-  // 志者時代専用アイコン：通常版とは独立。画像登録時にパスを設定。
   "アズレート赤": "",
   "リヴィ赤": "",
   "ヴァルテル赤": "",
