@@ -177,3 +177,32 @@ a.department-person-identity:hover .department-person-name {color:var(--accent);
 .basilisk-trivia { margin-top:52px; }
 /* Compact empty gallery slots until the establishment has artwork. */
 .basilisk-gallery .gallery-placeholder { min-height:96px; }
+
+/* COLD WAR cards: color is limited to the top edge, including on hover. */
+.cold-war-card.wto-card { --alliance-color: var(--accent); }
+.cold-war-card.nato-card { --alliance-color: #398cff; }
+.link-card.cold-war-card::before {
+  width: 100%; background: var(--alliance-color);
+  box-shadow: 0 0 12px 2px var(--alliance-color);
+}
+.link-card.cold-war-card:hover { border-color: var(--line); }
+.link-card.cold-war-card .entry-code, .link-card.cold-war-card .card-arrow { color: var(--muted); }
+.alliance-page.nato-page { --accent: #398cff; --accent-hover: #65a7ff; --accent-soft: rgb(57 140 255 / 9%); }
+.alliance-page .roster-subgroup + .roster-subgroup { margin-top: 28px; }
+.alliance-page .department-person-list { margin-top: 14px; }
+
+.link-card.cold-war-card .ui-arrow { background-color: var(--muted); }
+.alliance-page .article-section .history-heading,
+.crimsoned-article .history-heading { border-bottom: 1px solid var(--line-soft); padding-bottom: 8px; }
+.alliance-page .article-section .department-person-description p { margin: 0; }
+.alliance-page .article-section .roster-subgroup-title { margin: 0 0 10px; }
+.alliance-page .article-section .department-person-list > .roster-subgroup-title { margin-top: 16px; }
+.alliance-page .article-section { scroll-margin-top: 100px; }
+
+/* Cold War / use standard department groups without a nested panel. */
+.alliance-page .department-detail-members {scroll-margin-top:100px;}
+.alliance-page .department-person-group[id], .crimsoned-article {scroll-margin-top:100px;}
+.alliance-page .department-detail-members + .article-section {margin-top:36px;}
+.alliance-page .article-section .department-person-group > h3 {margin:0 0 12px;}
+body[data-character-form="crimsoned"] .character-section-summary .section-code {margin-right:14px;}
+body[data-character-form="crimsoned"] .character-related-pages .section-code {margin-right:14px;}

@@ -8,7 +8,11 @@
   const count = document.getElementById('character-count');
   const reset = document.getElementById('character-reset');
   if (ids.some(id => !fields[id])) return;
-  const cards = Array.from(grid.querySelectorAll('.character-entry'));
+  const pastSection = document.getElementById('past-immortals');
+  const pastGrid = document.getElementById('past-character-grid');
+  const pastCards = Array.from(pastGrid?.querySelectorAll('.character-entry') || []);
+  const pastSet = new Set(pastCards);
+  const cards = [...grid.querySelectorAll('.character-entry'), ...pastCards];
   const collator = new Intl.Collator('ja', { numeric: true, sensitivity: 'base' });
   const tokens = value => (value || '').toLowerCase().trim().split(/\s+/).filter(Boolean);
   const hasToken = (value, token) => tokens(value).includes(token);
@@ -36,7 +40,8 @@
       ...factions.filter(value => value === 'un').map(value => getTag('faction', value)),
       ...tokens(card.dataset.departments).map(value => getTag('department', value)),
       getTag('agent-type', (card.dataset.agentType || '').trim()),
-      ...factions.filter(value => value !== 'un').map(value => getTag('faction', value))
+      ...factions.filter(value => value !== 'un').map(value => getTag('faction', value)),
+      ...tokens(card.dataset.historicalFactions).map(value => getTag('faction', value))
     ].filter(Boolean);
     const unique = [...new Set(displayed)];
     holder.replaceChildren(...unique.map(label => {
@@ -66,20 +71,21 @@
     }
     let visible = 0;
     sorted.forEach(card => {
-      grid.appendChild(card);
+      (pastSet.has(card) ? pastGrid : grid).appendChild(card);
       const searchText = clean([
         card.querySelector('.character-entry-name')?.textContent,
         card.dataset.sortName,
         card.dataset.search
       ].join(' '));
       const matches = (!query || searchText.includes(query)) &&
-        (chosen.faction === 'all' || hasToken(card.dataset.factions, chosen.faction)) &&
+        (chosen.faction === 'all' || (hasToken(card.dataset.factions, chosen.faction) || hasToken(card.dataset.historicalFactions, chosen.faction))) &&
         (chosen.department === 'all' || hasToken(card.dataset.departments, chosen.department)) &&
         (chosen.agentType === 'all' || hasToken(card.dataset.agentType, chosen.agentType)) &&
         (chosen.gender === 'all' || card.dataset.gender === chosen.gender);
       card.hidden = !matches;
       if (matches) visible++;
     });
+    if (pastSection) pastSection.hidden = !pastCards.some(card => !card.hidden);
     if (count) count.textContent = `${visible} / ${cards.length} CHARACTERS`;
   }
   fields.query.addEventListener('input', update);

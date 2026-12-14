@@ -61,3 +61,7 @@
   .directory-controls label[for="character-sort"] { flex:0 0 100%; }
   .directory-controls .directory-control-label select { font-size:12px; padding:8px 7px; }
 }
+
+/* Past characters remain a separate directory group during search and sorting. */
+#past-immortals {scroll-margin-top:105px;}
+#past-immortals[hidden] {display:none !important;}

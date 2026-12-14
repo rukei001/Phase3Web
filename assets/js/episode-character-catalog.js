@@ -305,8 +305,8 @@ window.PHASE3_EPISODE_CATALOG = {
     },
     {
       "id": "luclezia",
-      "name": "LUCLEZIA",
-      "search": "ルクレツィア Luclezia ルクレツィア",
+      "name": "LUCREȚIA",
+      "search": "ルクレツィア Lucreția Vlad Lucretia Vlad Luclezia",
       "href": "../characters/luclezia.html",
       "factions": [
         "un"
@@ -315,7 +315,7 @@ window.PHASE3_EPISODE_CATALOG = {
     {
       "id": "ljudi",
       "name": "LJUDI",
-      "search": "リュディ Ljudi リュディ",
+      "search": "リュディ リュドミル リュドミラ Ljudi Ljudmil Draganov Ljudmila Draganova Людмил Драганов Людмила Драганова",
       "href": "../characters/ljudi.html",
       "factions": [
         "un"
@@ -454,6 +454,124 @@ window.PHASE3_EPISODE_CATALOG = {
       "href": "../characters/azreto2.html",
       "factions": [
         "rasplata"
+      ]
+    },
+    {
+      "id": "ryonghae",
+      "name": "RYONGHAE",
+      "search": "リョンヘ 리･룡해 리룡해 룡해 李龍海 Ri Ryonghae North Korea Pyongyang",
+      "href": "../characters/ryonghae.html",
+      "factions": [
+        "un"
+      ]
+    },
+    {
+      "id": "kushtrim",
+      "name": "KUSHTRIM",
+      "search": "クシュトリム Kushtrim Kosovo Pristina",
+      "href": "../characters/kushtrim.html",
+      "factions": [
+        "un"
+      ]
+    },
+    {
+      "id": "mitica",
+      "name": "MITICĂ",
+      "search": "ミティカ Mitică Mitica Moldova Chisinau",
+      "href": "../characters/mitica.html",
+      "factions": [
+        "un"
+      ]
+    },
+    {
+      "id": "athena",
+      "name": "ATHENA",
+      "search": "アテナ Athena Greece Athens",
+      "href": "../characters/athena.html",
+      "factions": [
+        "un"
+      ]
+    },
+    {
+      "id": "mary",
+      "name": "MARY JANE",
+      "search": "メリー Mary Jane Succubus サキュバス Limina",
+      "href": "../characters/mary.html",
+      "factions": [
+        "un"
+      ]
+    },
+    {
+      "id": "vaclav",
+      "name": "VÁCLAV",
+      "search": "ヴァーツラフ Václav vaclav Czechoslovakia チェコスロバキア",
+      "href": "../characters/vaclav.html",
+      "factions": []
+    },
+    {
+      "id": "helene",
+      "name": "HELENE",
+      "search": "ヘレーネ Helene helene East Germany 東ドイツ",
+      "href": "../characters/helene.html",
+      "factions": []
+    },
+    {
+      "id": "milovan",
+      "name": "MILOVAN",
+      "search": "ミロヴァン Milovan milovan Yugoslavia ユーゴスラビア",
+      "href": "../characters/milovan.html",
+      "factions": []
+    },
+    {
+      "id": "ludewich",
+      "name": "LUDEWICH",
+      "search": "ルートヴィヒ Ludewich ludewich Germany / German Empire ドイツ ドイツ帝国",
+      "href": "../characters/ludewich.html",
+      "factions": []
+    },
+    {
+      "id": "luis",
+      "name": "LUIS",
+      "search": "ルイス Luis Garcia Cuba Havana",
+      "href": "../characters/luis.html",
+      "factions": [
+        "un"
+      ]
+    },
+    {
+      "id": "vivienne",
+      "name": "VIVIENNE",
+      "search": "ヴィヴィアン Vivienne Vivien Luxembourg",
+      "href": "../characters/vivienne.html",
+      "factions": [
+        "un"
+      ]
+    },
+    {
+      "id": "orhan",
+      "name": "ORHAN",
+      "search": "オルハン Orhan Turkey Istanbul",
+      "href": "../characters/orhan.html",
+      "factions": [
+        "un"
+      ]
+    },
+    {
+      "id": "ceslav",
+      "name": "ČESLAV",
+      "search": "チェスラフ Česlav Bartoš Ceslav Bartos Czech Republic Prague",
+      "href": "../characters/ceslav.html",
+      "factions": [
+        "un"
+      ]
+    },
+    {
+      "id": "sona",
+      "name": "SOŇA",
+      "search": "ソニャ Soňa Bartošová Sona Bartosova Slovakia Bratislava",
+      "href": "../characters/sona.html",
+      "factions": [
+        "un"
       ]
     }
   ],

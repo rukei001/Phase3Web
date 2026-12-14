@@ -296,3 +296,13 @@ main:not(:has(#qa:not([hidden]))) .character-toc a[href="#qa"] {display:none!imp
   .qa-answer {grid-template-columns:2.9rem minmax(0,1fr);gap:8px;margin:0 12px;padding:12px 0 15px;}
   .qa-question-number,.qa-answer-label {font-size:.84rem;}
 }
+
+/* PAST IMMORTALS / HISTORY: optional chronological subheadings. */
+.character-section-content .history-heading {
+  margin:28px 0 14px;
+  padding-bottom:9px;
+  border-bottom:1px solid var(--line-soft);
+  font-family:var(--font-ui);
+  letter-spacing:.06em;
+}
+.character-section-content .history-heading:first-child {margin-top:0;}

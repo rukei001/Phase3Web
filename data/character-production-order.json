@@ -58,8 +58,9 @@
     {
       "id": "10",
       "region": "TR",
-      "character": null,
-      "page": null
+      "character": "ORHAN",
+      "page": "orhan.html",
+      "name_ja": "オルハン"
     },
     {
       "id": "11",
@@ -172,7 +173,7 @@
     {
       "id": "29",
       "region": "RO",
-      "character": "LUCLEZIA",
+      "character": "LUCREȚIA",
       "page": "luclezia.html"
     },
     {
@@ -208,8 +209,8 @@
     {
       "id": "35",
       "region": "GR",
-      "character": null,
-      "page": null
+      "character": "ATHENA",
+      "page": "athena.html"
     },
     {
       "id": "36",
@@ -232,8 +233,8 @@
     {
       "id": "39",
       "region": "KP",
-      "character": null,
-      "page": null
+      "character": "RYONGHAE",
+      "page": "ryonghae.html"
     },
     {
       "id": "40",
@@ -256,8 +257,9 @@
     {
       "id": "43",
       "region": "CU",
-      "character": null,
-      "page": null
+      "character": "LUIS",
+      "page": "luis.html",
+      "name_ja": "ルイス"
     },
     {
       "id": "44",
@@ -346,14 +348,14 @@
     {
       "id": "58",
       "region": "XK",
-      "character": null,
-      "page": null
+      "character": "KUSHTRIM",
+      "page": "kushtrim.html"
     },
     {
       "id": "59",
       "region": "MD",
-      "character": null,
-      "page": null
+      "character": "MITICĂ",
+      "page": "mitica.html"
     },
     {
       "id": "60",
@@ -388,6 +390,27 @@
       "name_ja": "イーファ"
     },
     {
+      "id": "65",
+      "region": "LU",
+      "character": "VIVIENNE",
+      "page": "vivienne.html",
+      "name_ja": "ヴィヴィアン"
+    },
+    {
+      "id": "66",
+      "region": "CZ",
+      "character": "ČESLAV",
+      "page": "ceslav.html",
+      "name_ja": "チェスラフ"
+    },
+    {
+      "id": "67",
+      "region": "SK",
+      "character": "SOŇA",
+      "page": "sona.html",
+      "name_ja": "ソニャ"
+    },
+    {
       "id": "1000",
       "region": null,
       "character": "KAMUI",
@@ -399,6 +422,41 @@
       "region": null,
       "character": "XIAOBAI",
       "page": "xiaobai.html"
+    },
+    {
+      "id": "1002",
+      "region": null,
+      "character": "MARY JANE",
+      "page": "mary.html",
+      "name_ja": "メリー"
+    },
+    {
+      "id": "2000",
+      "region": null,
+      "character": "VÁCLAV",
+      "page": "vaclav.html",
+      "name_ja": "ヴァーツラフ"
+    },
+    {
+      "id": "2001",
+      "region": null,
+      "character": "HELENE",
+      "page": "helene.html",
+      "name_ja": "ヘレーネ"
+    },
+    {
+      "id": "2002",
+      "region": null,
+      "character": "MILOVAN",
+      "page": "milovan.html",
+      "name_ja": "ミロヴァン"
+    },
+    {
+      "id": "2003",
+      "region": null,
+      "character": "LUDEWICH",
+      "page": "ludewich.html",
+      "name_ja": "ルートヴィヒ"
     }
   ]
 }
