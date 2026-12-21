@@ -22,7 +22,7 @@ window.PHASE3_CHARACTER_ICONS = {
   "ジャック": "assets/images/icons/IconJack.webp",
   "スヴァンテ": "assets/images/icons/IconSvante.webp",
   "セシル": "",
-  "ゾラン": "",
+  "ゾラン": "assets/images/icons/IconZoran.webp",
   "テウタ": "",
   "ユオン": "",
   "ノア": "assets/images/icons/IconNoah.webp",
